@@ -1,0 +1,10 @@
+{
+  "code": "# Write your MySQL query statement below\nSELECT player_id, MIN(event_date) AS first_login\nFROM Activity\nGROUP BY player_id;",
+  "difficulty": "Easy",
+  "language": "unknown",
+  "platform": "LeetCode",
+  "problemName": "Game Play Analysis I",
+  "problemNumber": "511",
+  "submissionDate": "2026-09-05T18:27:19.020Z",
+  "submissionUrl": "https://leetcode.com/problems/game-play-analysis-i/"
+}
