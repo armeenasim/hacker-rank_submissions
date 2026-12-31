@@ -1,10 +1,10 @@
 {
-  "code": "class Solution:\n    def romanToInt(self, s: str) -> int:\n        \n        ",
+  "code": "class Solution:\n    def romanToInt(self, s):\n        val = {\n            'I': 1,\n            'V': 5,\n            'X': 10,\n            'L': 50,\n            'C': 100,\n            'D': 500,\n            'M': 1000\n        }\n\n        total = 0\n\n        for i in range(len(s) - 1):\n            if val[s[i]] < val[s[i + 1]]:\n                total -= val[s[i]]\n            else:\n                total += val[s[i]]\n\n        return total + val[s[-1]]\n        ",
   "difficulty": "Easy",
   "language": "python3",
   "platform": "LeetCode",
   "problemName": "Roman to Integer",
   "problemNumber": "13",
-  "submissionDate": "2026-08-21T17:48:02.103Z",
+  "submissionDate": "2026-08-21T17:48:07.573Z",
   "submissionUrl": "https://leetcode.com/problems/roman-to-integer/"
 }
