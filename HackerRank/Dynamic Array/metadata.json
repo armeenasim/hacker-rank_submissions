@@ -1,0 +1,9 @@
+{
+  "code": "#!/bin/python3\n\nimport math\nimport os\nimport random\nimport re\nimport sys\n\n#\n# Complete the 'dynamicArray' function below.\n#\n# The function is expected to return an INTEGER_ARRAY.\n# The function accepts following parameters:\n#  1. INTEGER n\n#  2. 2D_INTEGER_ARRAY queries\n#\n\ndef dynamicArray(n, queries):\n    seq = [[] for _ in range(n)]\n\n    lastAnswer = 0\n    result = []\n\n    for query in queries:\n        query_type, x, y = query\n\n        idx = (x ^ lastAnswer) % n\n\n        if query_type == 1:\n            seq[idx].append(y)\n\n        else:\n            lastAnswer = seq[idx][y % len(seq[idx])]\n            result.append(lastAnswer)\n\n    return result\n\nif __name__ == '__main__':\n    fptr = open(os.environ['OUTPUT_PATH'], 'w')\n\n    first_multiple_input = input().rstrip().split()\n\n    n = int(first_multiple_input[0])\n\n    q = int(first_multiple_input[1])\n\n    queries = []\n\n    for _ in range(q):\n        queries.append(list(map(int, input().rstrip().split())))\n\n    result = dynamicArray(n, queries)\n\n    fptr.write('\\n'.join(map(str, result)))\n    fptr.write('\\n')\n\n    fptr.close()\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Dynamic Array",
+  "submissionDate": "2026-08-24T18:46:58.070Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/dynamic-array/problem?isFullScreen=true"
+}
