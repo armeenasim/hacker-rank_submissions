@@ -1,0 +1,9 @@
+{
+  "code": "#!/bin/python3\n\nimport math\nimport os\nimport random\nimport re\nimport sys\n\n#\n# Complete the 'miniMaxSum' function below.\n#\n# The function accepts INTEGER_ARRAY arr as parameter.\n#\n\ndef miniMaxSum(arr):\n    total = sum(arr)\n\n    minimum = total - max(arr)\n    maximum = total - min(arr)\n\n    print(minimum, maximum)\n    \nif __name__ == '__main__':\n\n    arr = list(map(int, input().rstrip().split()))\n\n    miniMaxSum(arr)\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Mini-Max Sum",
+  "submissionDate": "2026-08-29T18:43:41.652Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/mini-max-sum/problem?isFullScreen=true"
+}
