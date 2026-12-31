@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def romanToInt(self, s: str) -> int:\n        ",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Roman to Integer",
+  "problemNumber": "13",
+  "submissionDate": "2026-08-21T17:47:50.422Z",
+  "submissionUrl": "https://leetcode.com/problems/roman-to-integer/submissions/1908296777/"
+}
