@@ -1,0 +1,9 @@
+{
+  "code": "\n\ndef solveMeFirst(a,b):\n\treturn a+b\n\n\nnum1 = int(input())\nnum2 = int(input())\nres = solveMeFirst(num1,num2)\nprint(res)\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Solve Me First",
+  "submissionDate": "2026-08-17T18:45:13.976Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/solve-me-first/problem?isFullScreen=true"
+}
