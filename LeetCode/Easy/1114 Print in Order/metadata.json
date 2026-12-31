@@ -1,0 +1,10 @@
+{
+  "code": "from threading import Semaphore\n\nclass Foo:\n    def __init__(self):\n        self.second_sem = Semaphore(0)\n        self.third_sem = Semaphore(0)\n\n    def first(self, printFirst):\n        printFirst()\n        self.second_sem.release()\n\n    def second(self, printSecond):\n        self.second_sem.acquire()\n        printSecond()\n        self.third_sem.release()\n\n    def third(self, printThird):\n        self.third_sem.acquire()\n        printThird()",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Print in Order",
+  "problemNumber": "1114",
+  "submissionDate": "2026-09-22T18:58:12.207Z",
+  "submissionUrl": "https://leetcode.com/problems/print-in-order/"
+}
