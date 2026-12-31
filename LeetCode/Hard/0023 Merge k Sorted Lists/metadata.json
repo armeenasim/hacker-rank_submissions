@@ -1,10 +1,10 @@
 {
   "code": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def mergeKLists(self, lists: List[Optional[ListNode]]) -> Optional[ListNode]:\n        import heapq\n\n\n        heap = []\n\n        for i, node in enumerate(lists):\n            if node:\n                heapq.heappush(heap, (node.val, i, node))\n\n        dummy = ListNode(0)\n        current = dummy\n\n        while heap:\n\n            value, i, node = heapq.heappop(heap)\n\n            current.next = node\n            current = current.next\n\n            if node.next:\n                heapq.heappush(heap, (node.next.val, i, node.next))\n\n        return dummy.next\n        ",
   "difficulty": "Hard",
-  "language": "python3",
+  "language": "unknown",
   "platform": "LeetCode",
   "problemName": "Merge k Sorted Lists",
   "problemNumber": "23",
-  "submissionDate": "2026-09-11T04:45:40.454Z",
-  "submissionUrl": "https://leetcode.com/problems/merge-k-sorted-lists/"
+  "submissionDate": "2026-09-14T17:51:50.950Z",
+  "submissionUrl": "https://leetcode.com/problems/longest-palindromic-substring/description/"
 }
