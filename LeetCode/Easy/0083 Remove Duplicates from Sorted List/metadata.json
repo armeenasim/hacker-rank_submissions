@@ -1,0 +1,10 @@
+{
+  "code": "# Definition for singly-linked list.\n# class ListNode:\n#     def __init__(self, val=0, next=None):\n#         self.val = val\n#         self.next = next\nclass Solution:\n    def deleteDuplicates(self, head):\n        current = head\n\n        while current and current.next:\n            if current.val == current.next.val:\n                current.next = current.next.next\n            else:\n                current = current.next\n\n        return head",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Remove Duplicates from Sorted List",
+  "problemNumber": "83",
+  "submissionDate": "2026-08-26T18:33:32.069Z",
+  "submissionUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/"
+}
