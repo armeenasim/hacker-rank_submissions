@@ -7,7 +7,7 @@
 class Solution:
     def isSameTree(self, p: Optional[TreeNode], q: Optional[TreeNode]) -> bool:
 
-        # first we have 3 cases, both empty so true, 
+        # first we have 3 cases, both empty so true, if either empty then fals
         if p is None and q is None:
             return True
         if p is None or q is None:
