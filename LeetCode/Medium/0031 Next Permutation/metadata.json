@@ -1,10 +1,10 @@
 {
   "code": "class Solution:\n    def nextPermutation(self, nums):\n        i = len(nums) - 2\n\n        while i >= 0 and nums[i] >= nums[i + 1]:\n            i -= 1\n        if i >= 0:\n            j = len(nums) - 1\n            while nums[j] <= nums[i]:\n                j -= 1\n            nums[i], nums[j] = nums[j], nums[i]\n        nums[i + 1:] = reversed(nums[i + 1:])\n\n    ",
   "difficulty": "Medium",
-  "language": "python3",
+  "language": "unknown",
   "platform": "LeetCode",
   "problemName": "Next Permutation",
   "problemNumber": "31",
-  "submissionDate": "2026-08-29T18:39:38.279Z",
-  "submissionUrl": "https://leetcode.com/problems/next-permutation/"
+  "submissionDate": "2026-08-30T18:39:41.320Z",
+  "submissionUrl": "https://leetcode.com/problems/regular-expression-matching/description/"
 }
