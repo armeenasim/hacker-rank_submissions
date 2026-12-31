@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def searchInsert(self, nums: List[int], target: int) -> int:\n        left = 0\n        right = len(nums) - 1\n\n        while left <= right:\n            mid = (left + right) // 2\n\n            if nums[mid] == target:\n                return mid\n\n            elif nums[mid] < target:\n                left = mid + 1\n\n            else:\n                right = mid - 1\n\n        return left",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Search Insert Position",
+  "problemNumber": "35",
+  "submissionDate": "2026-09-17T18:24:55.879Z",
+  "submissionUrl": "https://leetcode.com/problems/search-insert-position/submissions/2145066673/"
+}
