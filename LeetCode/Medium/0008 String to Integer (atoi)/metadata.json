@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def myAtoi(self, s: str) -> int:\n        #1 ignore any leading whitespaces\n        position = 0\n        while position < len(s) and s[position] == \" \":\n            position += 1\n\n        #2 determining signedness \n        sign = 1\n        while s[position] == \"-\" or s[position] == \"+\":\n            if s[position] == \"-\":\n                sign *= -1\n                position += 1\n            else:\n                sign = 1\n                position +=1\n        \n        #3 reading actual digits/ number\n        number= 0\n        while position < len(s) and s[position].isdigit():\n            number = number * 10 + int(s[position])\n            position += 1\n\n        #applying sign\n        final = number * sign\n\n\n        #4 apply rounding and range\n        if final > 2147483647:\n            final = 2147483647\n        elif final < -2147483648:\n            final = -2147483648\n        \n\n    \n        return final",
+  "difficulty": "Medium",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "String to Integer (atoi)",
+  "problemNumber": "8",
+  "submissionDate": "2026-09-15T04:26:14.942Z",
+  "submissionUrl": "https://leetcode.com/problems/string-to-integer-atoi/"
+}
