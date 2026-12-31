@@ -1,0 +1,9 @@
+{
+  "code": "#!/bin/python3\n\nimport math\nimport os\nimport random\nimport re\nimport sys\n\n#\n# Complete the 'kangaroo' function below.\n#\n# The function is expected to return a STRING.\n# The function accepts following parameters:\n#  1. INTEGER x1\n#  2. INTEGER v1\n#  3. INTEGER x2\n#  4. INTEGER v2\n#\n\ndef kangaroo(x1, v1, x2, v2):\n    if v1 == v2:\n        if x1 == x2:\n            return \"YES\"\n        return \"NO\"\n\n    if (x2 - x1) % (v1 - v2) == 0 and (x2 - x1) // (v1 - v2) >= 0:\n        return \"YES\"\n\n    return \"NO\"\n\nif __name__ == '__main__':\n    fptr = open(os.environ['OUTPUT_PATH'], 'w')\n\n    first_multiple_input = input().rstrip().split()\n\n    x1 = int(first_multiple_input[0])\n\n    v1 = int(first_multiple_input[1])\n\n    x2 = int(first_multiple_input[2])\n\n    v2 = int(first_multiple_input[3])\n\n    result = kangaroo(x1, v1, x2, v2)\n\n    fptr.write(result + '\\n')\n\n    fptr.close()\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Number Line Jumps",
+  "submissionDate": "2026-08-21T17:50:58.474Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/kangaroo/problem?isFullScreen=true"
+}
