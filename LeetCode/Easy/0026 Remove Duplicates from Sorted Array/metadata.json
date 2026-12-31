@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def removeDuplicates(self, nums: List[int]) -> int:\n        if not nums:\n            return 0\n\n        i = 0  \n\n        for j in range(1, len(nums)):\n            if nums[j] != nums[i]:\n                i += 1\n                nums[i] = nums[j]\n\n        return i + 1",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Remove Duplicates from Sorted Array",
+  "problemNumber": "26",
+  "submissionDate": "2026-08-22T17:42:27.885Z",
+  "submissionUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-array/submissions/2116454745/"
+}
