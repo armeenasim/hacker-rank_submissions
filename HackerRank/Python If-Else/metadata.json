@@ -1,0 +1,9 @@
+{
+  "code": "#!/bin/python3\n\nimport math\nimport os\nimport random\nimport re\nimport sys\n\n\n\nif __name__ == '__main__':\n    n = int(input().strip())\n\n    if n % 2 != 0:\n        print(\"Weird\")\n\n    elif 2 <= n <= 5:\n        print(\"Not Weird\")\n\n    elif 6 <= n <= 20:\n        print(\"Weird\")\n\n    else:\n        print(\"Not Weird\")\n",
+  "difficulty": "",
+  "language": "unknown",
+  "platform": "HackerRank",
+  "problemName": "Python If-Else",
+  "submissionDate": "2026-08-18T14:04:07.427Z",
+  "submissionUrl": "https://www.hackerrank.com/challenges/py-if-else/problem?isFullScreen=true"
+}
