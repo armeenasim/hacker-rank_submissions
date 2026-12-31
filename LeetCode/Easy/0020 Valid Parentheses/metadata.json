@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def isValid(self, s: str) -> bool:\n\n        pairs = {\n            ')': '(',\n            ']': '[',\n            '}': '{'\n        }\n\n        stack = []\n\n        for ch in s:\n\n            # Opening bracket\n            if ch in \"([{\":\n                stack.append(ch)\n\n            # Closing bracket\n            else:\n                # No opening bracket to match\n                if not stack:\n                    return False\n\n                top = stack.pop()\n\n                # Check if brackets match\n                if top != pairs[ch]:\n                    return False\n\n        # Stack should be empty if all brackets matched\n        return len(stack) == 0",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Valid Parentheses",
+  "problemNumber": "20",
+  "submissionDate": "2026-08-22T17:41:29.214Z",
+  "submissionUrl": "https://leetcode.com/problems/valid-parentheses/submissions/2116453510/"
+}
