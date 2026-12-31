@@ -1,0 +1,10 @@
+{
+  "code": "# Definition for singly-linked list.\n# class ListNode:\nclass Solution:\n    def addTwoNumbers(self, l1, l2):\n\n        dummy = ListNode(0)\n        current = dummy\n        carry = 0\n\n        while l1 or l2 or carry:\n\n            x = l1.val if l1 else 0\n            y = l2.val if l2 else 0\n\n            total = x + y + carry\n\n            carry = total // 10\n\n            current.next = ListNode(total % 10)\n\n            current = current.next\n\n            if l1:\n                l1 = l1.next\n\n            if l2:\n                l2 = l2.next\n\n        return dummy.next",
+  "difficulty": "Medium",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Add Two Numbers",
+  "problemNumber": "2",
+  "submissionDate": "2026-08-22T17:40:32.732Z",
+  "submissionUrl": "https://leetcode.com/problems/add-two-numbers/submissions/2116452333/"
+}
