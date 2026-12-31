@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def generateParenthesis(self, n: int) -> List[str]:\n\n        result = []\n\n        def backtrack(current, open, close):\n\n            if len(current) == 2 * n:\n                result.append(current)\n                return\n\n            if open < n:\n                backtrack(current + \"(\", open + 1, close)\n\n            if close < open:\n                backtrack(current + \")\", open, close + 1)\n\n        backtrack(\"\", 0, 0)\n\n        return result",
+  "difficulty": "Medium",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Generate Parentheses",
+  "problemNumber": "22",
+  "submissionDate": "2026-09-07T18:23:26.744Z",
+  "submissionUrl": "https://leetcode.com/problems/generate-parentheses/"
+}
