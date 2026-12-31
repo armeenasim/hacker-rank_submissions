@@ -1,0 +1,10 @@
+{
+  "code": "# Write your MySQL query statement below\nSELECT\n    t.request_at AS Day,\n    ROUND(AVG(t.status != 'completed'), 2) AS 'Cancellation Rate'\nFROM Trips t\nJOIN Users c\n    ON t.client_id = c.users_id\nJOIN Users d\n    ON t.driver_id = d.users_id\nWHERE c.banned = 'No'\n    AND d.banned = 'No'\n    AND t.request_at BETWEEN '2013-10-01' AND '2013-10-03'\nGROUP BY t.request_at;",
+  "difficulty": "Hard",
+  "language": "unknown",
+  "platform": "LeetCode",
+  "problemName": "Trips and Users",
+  "problemNumber": "262",
+  "submissionDate": "2026-09-22T18:58:57.111Z",
+  "submissionUrl": "https://leetcode.com/problems/trips-and-users/"
+}
