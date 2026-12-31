@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def longestPalindrome(self, s: str) -> str:\n        result = \"\"\n\n        for i in range(len(s)):\n\n            # Odd length\n            left = i\n            right = i\n\n            while left >= 0 and right < len(s) and s[left] == s[right]:\n\n                if right - left + 1 > len(result):\n                    result = s[left:right + 1]\n\n                left -= 1\n                right += 1\n\n            # Even length\n            left = i\n            right = i + 1\n\n            while left >= 0 and right < len(s) and s[left] == s[right]:\n\n                if right - left + 1 > len(result):\n                    result = s[left:right + 1]\n\n                left -= 1\n                right += 1\n\n        return result",
+  "difficulty": "Unknown",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Longest Palindromic Substring",
+  "problemNumber": "",
+  "submissionDate": "2026-09-15T03:42:19.851Z",
+  "submissionUrl": "https://leetcode.com/problems/longest-palindromic-substring/submissions/2141862972/"
+}
