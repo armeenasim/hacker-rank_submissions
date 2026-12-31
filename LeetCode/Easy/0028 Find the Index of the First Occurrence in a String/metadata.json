@@ -1,10 +1,10 @@
 {
   "code": "class Solution:\n    def strStr(self, haystack: str, needle: str) -> int:\n        for i in range(len(haystack) - len(needle) + 1):\n            if haystack[i:i+len(needle)] == needle:\n                return i\n\n        return -1\n        \n        ",
   "difficulty": "Easy",
-  "language": "python3",
+  "language": "unknown",
   "platform": "LeetCode",
   "problemName": "Find the Index of the First Occurrence in a String",
   "problemNumber": "28",
-  "submissionDate": "2026-08-23T18:26:04.147Z",
-  "submissionUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/submissions/2117711515/"
+  "submissionDate": "2026-08-26T18:32:18.794Z",
+  "submissionUrl": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/description/"
 }
