@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def isAnagram(self, s: str, t: str) -> bool:\n        return sorted(s)== sorted(t)",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Valid Anagram",
+  "problemNumber": "242",
+  "submissionDate": "2026-09-02T17:59:37.675Z",
+  "submissionUrl": "https://leetcode.com/problems/valid-anagram/"
+}
