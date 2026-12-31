@@ -1,0 +1,10 @@
+{
+  "code": "# Write your MySQL query statement below\nSELECT e.name AS Employee\nFROM Employee e\nJOIN Employee m\n    ON e.managerId = m.id\nWHERE e.salary > m.salary;",
+  "difficulty": "Easy",
+  "language": "unknown",
+  "platform": "LeetCode",
+  "problemName": "Employees Earning More Than Their Managers",
+  "problemNumber": "181",
+  "submissionDate": "2026-09-04T18:38:02.781Z",
+  "submissionUrl": "https://leetcode.com/problems/employees-earning-more-than-their-managers/"
+}
