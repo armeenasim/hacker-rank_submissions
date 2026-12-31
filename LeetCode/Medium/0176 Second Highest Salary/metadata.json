@@ -1,0 +1,10 @@
+{
+  "code": "# Write your MySQL query statement below\nSELECT MAX(salary) AS SecondHighestSalary\nFROM Employee\nWHERE salary < (\n    SELECT MAX(salary)\n    FROM Employee\n);",
+  "difficulty": "Medium",
+  "language": "unknown",
+  "platform": "LeetCode",
+  "problemName": "Second Highest Salary",
+  "problemNumber": "176",
+  "submissionDate": "2026-09-06T17:25:39.628Z",
+  "submissionUrl": "https://leetcode.com/problems/second-highest-salary/"
+}
