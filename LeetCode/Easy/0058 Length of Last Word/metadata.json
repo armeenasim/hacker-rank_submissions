@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def lengthOfLastWord(self, s: str):\n        words= s.split()\n        x= words[-1]\n        return len(x)\n\n        ",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Length of Last Word",
+  "problemNumber": "58",
+  "submissionDate": "2026-08-20T14:29:08.592Z",
+  "submissionUrl": "https://leetcode.com/problems/length-of-last-word/submissions/2114034653/"
+}
