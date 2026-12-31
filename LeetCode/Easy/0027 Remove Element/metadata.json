@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    \n    def removeElement(self, nums, val):\n        k = 0\n        \n        for i in range(len(nums)):\n            if nums[i] != val:\n                nums[k] = nums[i]\n                k += 1\n        \n        return k\n\n        ",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Remove Element",
+  "problemNumber": "27",
+  "submissionDate": "2026-08-23T18:21:02.389Z",
+  "submissionUrl": "https://leetcode.com/problems/remove-element/submissions/1919321344/"
+}
