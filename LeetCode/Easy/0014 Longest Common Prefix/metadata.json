@@ -1,10 +1,10 @@
 {
-  "code": "class Solution(object):\n    def longestCommonPrefix(self, strs):\n        \"\"\"\n        :type strs: List[str]\n        :rtype: str\n        \"\"\"\n     \n        if not strs:\n            return \"\"\n\n        strs.sort()\n        first, last = strs[0], strs[-1]\n        i = 0\n\n        while i < len(first) and i < len(last) and first[i] == last[i]:\n            i += 1\n\n        return first[:i]\n        ",
+  "code": "class Solution:\n    \n    def removeElement(self, nums, val):\n        k = 0\n        \n        for i in range(len(nums)):\n            if nums[i] != val:\n                nums[k] = nums[i]\n                k += 1\n        \n        return k\n\n        ",
   "difficulty": "Easy",
   "language": "python3",
   "platform": "LeetCode",
   "problemName": "Longest Common Prefix",
   "problemNumber": "14",
-  "submissionDate": "2026-08-23T18:20:38.499Z",
-  "submissionUrl": "https://leetcode.com/problems/longest-common-prefix/"
+  "submissionDate": "2026-08-23T18:20:57.132Z",
+  "submissionUrl": "https://leetcode.com/problems/remove-element/"
 }
