@@ -4,9 +4,9 @@ class Solution:
         :type x: int
         :rtype: bool
         """
-        x= str(x)
-        rev= x[::-1]
-        if x==rev:
+        x = str(x)
+        rev = x[::-1]
+        if x == rev:
             return True
         else:
             return False
