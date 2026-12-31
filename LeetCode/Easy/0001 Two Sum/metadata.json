@@ -1,10 +1,10 @@
 {
   "code": "class Solution(object):\n    def twoSum(self, nums, target):\n        # \"\"\"\n        # :type nums: List[int]\n        # :type target: int\n        # :rtype: List[int]\n        \n        n= len(nums)\n        for i in range(n):\n            for j in range(i+1,n):\n                if nums[i] + nums[j] == target:\n                    return [i,j]",
   "difficulty": "Easy",
-  "language": "python",
+  "language": "unknown",
   "platform": "LeetCode",
   "problemName": "Two Sum",
   "problemNumber": "1",
-  "submissionDate": "2026-08-18T13:50:07.880Z",
-  "submissionUrl": "https://leetcode.com/problems/two-sum/submissions/2111485333/"
+  "submissionDate": "2026-08-18T13:52:01.966Z",
+  "submissionUrl": "https://leetcode.com/problems/palindrome-number/description/"
 }
