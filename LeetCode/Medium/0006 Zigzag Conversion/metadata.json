@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def convert(self, s: str, numRows: int) -> str:\n        if numRows == 1 or numRows >= len(s):\n            return s\n\n        rows = [\"\"] * numRows\n\n        row = 0\n        direction = 1\n\n        for char in s:\n            rows[row] += char\n\n            if row == 0:\n                direction = 1\n\n            elif row == numRows - 1:\n                direction = -1\n\n            row += direction\n\n        return \"\".join(rows)",
+  "difficulty": "Medium",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Zigzag Conversion",
+  "problemNumber": "6",
+  "submissionDate": "2026-08-31T18:01:03.739Z",
+  "submissionUrl": "https://leetcode.com/problems/zigzag-conversion/submissions/2126454071/"
+}
