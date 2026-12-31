@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def longestCommonPrefix(self, strs: List[str]) -> str:\n        ",
+  "difficulty": "Easy",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Longest Common Prefix",
+  "problemNumber": "14",
+  "submissionDate": "2026-08-23T18:20:21.209Z",
+  "submissionUrl": "https://leetcode.com/problems/longest-common-prefix/submissions/"
+}
