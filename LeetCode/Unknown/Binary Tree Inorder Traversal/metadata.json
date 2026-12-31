@@ -1,0 +1,10 @@
+{
+  "code": "class Solution:\n    def inorderTraversal(self, root):\n        result = []\n\n        def inorder(node):\n            if node is None:\n                return\n",
+  "difficulty": "Unknown",
+  "language": "python3",
+  "platform": "LeetCode",
+  "problemName": "Binary Tree Inorder Traversal",
+  "problemNumber": "",
+  "submissionDate": "2026-08-17T19:00:06.506Z",
+  "submissionUrl": "https://leetcode.com/problems/binary-tree-inorder-traversal/submissions/2110529098/"
+}
