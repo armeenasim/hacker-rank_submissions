@@ -7,7 +7,6 @@ class Solution:
 
         # 2. Determine signedness
         sign = 1
-
         if position < len(s) and s[position] == "-":
             sign *= -1
             position += 1
